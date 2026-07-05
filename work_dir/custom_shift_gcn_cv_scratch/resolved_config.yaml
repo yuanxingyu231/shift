@@ -1,0 +1,30 @@
+data_roots:
+  left: /Users/yxy/Desktop/data-left
+  right: /Users/yxy/Desktop/data-right
+side: left
+folds:
+- 1
+- 2
+- 3
+- 4
+- 5
+output_dir: ./work_dir/custom_shift_gcn_cv_scratch
+sample_step: 10
+target_frame: 800
+exclude_joints:
+  left: []
+  right: []
+num_class: 4
+initialization: random
+batch_size: 4
+num_workers: 0
+max_epoch: 70
+base_lr: 0.0005
+momentum: 0.9
+weight_decay: 0.005
+eta_min: 1.0e-06
+label_smoothing: 0.05
+weighted_sampler: true
+class_weight: true
+seed: 123
+device: mps
